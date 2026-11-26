@@ -70,7 +70,7 @@ The SQLite database contains 15 tables:
 - `sales_history` (720 records)
 - `inventory_status` (12 records)
 - `customer_accounts` (350 records)
-- `financial_transactions` (800 records)
+- `financial_transactions` (820 records)
 - `raw_sample_inventory` (720 records)
 - `raw_sample_transactions` (700 records)
 - `ai_sales_forecasts` (120 records)
