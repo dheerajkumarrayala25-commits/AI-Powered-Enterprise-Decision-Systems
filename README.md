@@ -66,7 +66,7 @@ streamlit run app.py
 
 ## 🗄️ Database Architecture (`enterprise_decision_system.db`)
 
-The SQLite database contains 16 tables:
+The SQLite database contains 15 tables:
 - `sales_history` (720 records)
 - `inventory_status` (12 records)
 - `customer_accounts` (350 records)
