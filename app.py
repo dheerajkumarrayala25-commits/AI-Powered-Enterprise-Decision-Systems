@@ -1,7 +1,7 @@
 """
 AI-POWERED ENTERPRISE DECISION SYSTEM
 Consulting Analytics & Intelligent Decision Support Platform
-Author: Rayala Dheeraj Kumar (24STUCHH010133) | ICFAI Tech
+Author:Rayala DheerajKumar(24STUCHH010133) | ICFAI Tech
 Academic & Real-World Consulting Prototype
 Complete SQLite Persistence Engine (15 Relational Tables)
 """
